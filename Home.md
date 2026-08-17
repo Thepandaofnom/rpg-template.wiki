@@ -17,20 +17,20 @@ developing the them and gameplay concepts.
 
 ## Concept
     
-    Player Somehow finds themself trapped in a town. All routs out o town are blocked or some how turn them back to the heart of town as if some force 
+Player Somehow finds themself trapped in a town. All routs out o town are blocked or some how turn them back to the heart of town as if some force 
 
 has drawn them to this spot. Solving puzzles and interacting with the odd towns folks is the only way out before they are part of the town forever. 
 
 ## Mechanics
 
-    Decisions need to be made on how the game will play. Current plan is a health counter system where the player starts with 5 hp, player will not be 
+Decisions need to be made on how the game will play. Current plan is a health counter system where the player starts with 5 hp, player will not be 
 
 able to attack. Sneaking around will create more fear and make the game play more old school hard. Health should be recoverable but not usable as a 
 
 crutch and limited to only after challenges are cleared
 
 ## Story
-    TODO
+TODO
 
 ## Art-Assets
 
@@ -51,3 +51,5 @@ crutch and limited to only after challenges are cleared
 
 **World Objects**
 
+
+***
